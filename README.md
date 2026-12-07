@@ -79,3 +79,7 @@ npm run build          # 타입 검사 + 빌드
 ## 스택
 
 React 19 · TypeScript · Vite · three.js · React Three Fiber · drei · zustand · d3-scale / d3-shape · ws · node:test
+
+## 라이선스
+
+MIT
